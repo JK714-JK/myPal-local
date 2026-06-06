@@ -1,0 +1,39 @@
+# Version control
+.git
+.gitignore
+
+# Node
+**/node_modules
+**/npm-debug.log
+**/pnpm-debug.log
+
+# Builds & caches
+**/.next
+**/.turbo
+**/dist
+**/out
+
+# Env files — never ship local secrets into images
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Editor / OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Tests / coverage
+coverage
+**/*.log
+
+# Docker & deploy artefacts we don't need in build context
+Dockerfile
+**/Dockerfile
+docker-compose*.yml
+.github
+DEPLOYMENT.md
+README.md
